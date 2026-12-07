@@ -13,19 +13,20 @@ I build AI agents, evaluation tools, and small tools for everyday development.
 
 ## Start Here
 
-- 🧮 **[Modeling Workspace](https://mathemodel.com/)** — Try the mathematical modeling agent.
-- 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site)** — Lay out work scattered across AI chats; @mention its plugin in ChatGPT to sync progress automatically.
-- 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook#install-in-codex)** — Keep enrolled projects in sync from Codex, with context to return to when you switch tasks.
+- 🧮 **[Try the Modeling Workspace](https://mathemodel.com/)**
+- 🗂️ **[Set up your Idea Flows Site](https://github.com/patrlean/idea-flows-site#start-here)**
+- 🧭 **[Install Idea Flows Hook in Codex](https://github.com/patrlean/idea-flows-hook#install-in-codex)**
 
 ## Current Projects
 
 ### Agents & Developer Tools
 
-- 🧮 **[Open Math Model Agent](https://github.com/patrlean/open-math-model-agent)** — A local-first workspace from problem intake to code, paper, and verification.
-- 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site)** — An overview of work scattered across AI windows and chats, designed to ease the strain of switching between tasks. Status updates from your conversations, without manual maintenance.
-- 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook)** — Automatically record and sync enrolled projects from Codex, so you can find the progress and next step when you return, with less to keep in your head.
+- 🎙️ **[VoiceDuck](https://github.com/patrlean/VoiceDuck)** — I can tell a coding agent what I want faster than I can type it. I built VoiceDuck so audio from my Mac speakers doesn't get in the way when I dictate.
+- 🧮 **[Open Math Model Agent](https://github.com/patrlean/open-math-model-agent)** — Modeling takes several rounds of changing assumptions, running code, and writing up results. I wanted those decisions and the evidence behind them to stay together through the final paper.
+- 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site)** — With five AI chats open, I spend too much time figuring out where I left off. I wanted to see the work laid out in one place so I could get back to it.
+- 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook)** — A project board only helps if it's current. I wanted to leave a Codex chat and still have a record of where I left off, without writing another status update.
 
 ### Evaluation & Benchmarks
 
-- 🔎 **[MathModel Verifier](https://github.com/patrlean/mathmodel-verifier)** — Evaluate modeling reports with a fixed rubric, source quotations, and programmatic checks.
-- 🧪 **[Verifier Benchmark](https://github.com/patrlean/math-model-verifier-benchmark)** — Inject known defects into reports to test whether evaluators detect them.
+- 🔎 **[MathModel Verifier](https://github.com/patrlean/mathmodel-verifier)** — A score alone doesn't tell me what to fix in a modeling report. I wanted each judgment to point to evidence I could check in the original text.
+- 🧪 **[Verifier Benchmark](https://github.com/patrlean/math-model-verifier-benchmark)** — A longer report can score higher even when the evaluator misses a modeling error. I wanted to test whether it spots a specific flaw when the rest of the report stays the same.

@@ -13,19 +13,20 @@
 
 ## 从这里开始
 
-- 🧮 **[数学建模工作区](https://mathemodel.com/)** — 体验数学建模 Agent。
-- 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site/blob/main/README.zh-CN.md)** — 把分散在 AI 对话里的任务摊开；网页对话 @插件即可自动同步进展。
-- 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook/blob/main/README.zh-CN.md#安装)** — 自动记录已登记项目的 Codex 进展，切换任务时更容易找回上下文。
+- 🧮 **[体验数学建模工作区](https://mathemodel.com/)**
+- 🗂️ **[搭建自己的 Idea Flows Site](https://github.com/patrlean/idea-flows-site/blob/main/README.zh-CN.md)**
+- 🧭 **[在 Codex 里安装 Idea Flows Hook](https://github.com/patrlean/idea-flows-hook/blob/main/README.zh-CN.md#安装)**
 
 ## 当前项目
 
 ### Agent 与开发工具
 
-- 🧮 **[Open Math Model Agent](https://github.com/patrlean/open-math-model-agent)** — 从题目、代码到论文和核验的数学建模 Agent 工作区。
-- 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site/blob/main/README.zh-CN.md)** — 把分散在 AI 窗口和对话中的任务平铺在你面前，希望减轻多任务切换的眩晕和焦虑；状态随对话自动更新，无需手动维护。
-- 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook/blob/main/README.zh-CN.md)** — 自动记录并同步已登记项目的 Codex 进展，让你切回任务时看清进展和下一步，少一点需要记住的事。
+- 🎙️ **[VoiceDuck（语音降音）](https://github.com/patrlean/VoiceDuck/blob/main/README.zh-CN.md)** — 用 AI 写代码时，很多话直接说比打字快。我做 VoiceDuck，是为了开口时 Mac 的外放不会干扰语音输入。
+- 🧮 **[Open Math Model Agent](https://github.com/patrlean/open-math-model-agent/blob/main/README.zh-CN.md)** — 做一道建模题，要反复改假设、跑代码、写论文。我想把这些决定和证据留在同一个地方，写到最后还能查回每个结果是怎么来的。
+- 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site/blob/main/README.zh-CN.md)** — 同时开着好几个 AI 对话，每切回一个任务都得想自己做到哪儿了。我想把它们摊在同一个地方，一眼就能接上。
+- 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook/blob/main/README.zh-CN.md)** — 一忙起来，最容易忘的就是更新看板。我想关掉 Codex 对话后，下次回来依然能接着做，少写一份进度记录。
 
 ### 评估与基准
 
-- 🔎 **[MathModel Verifier](https://github.com/patrlean/mathmodel-verifier)** — 用固定量表、原文引用和程序校验评估数学建模报告。
-- 🧪 **[Verifier Benchmark](https://github.com/patrlean/math-model-verifier-benchmark)** — 向报告注入已知缺陷，检验评估器能否发现问题。
+- 🔎 **[MathModel Verifier](https://github.com/patrlean/mathmodel-verifier)** — 只有一个分数，我还是不知道建模报告该改哪里。我想让每条评分判断都有能回原文核对的证据。
+- 🧪 **[Verifier Benchmark](https://github.com/patrlean/math-model-verifier-benchmark)** — 报告篇幅长，评估器可能就给高分，模型里的错误却漏掉了。我想在同一篇报告里只改一处，看看评估器能不能指出那个问题。
