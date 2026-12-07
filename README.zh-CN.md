@@ -21,7 +21,7 @@
 
 ### Agent 与开发工具
 
-- 🎙️ **[VoiceDuck（语音降音）](https://github.com/patrlean/VoiceDuck/blob/main/README.zh-CN.md)** — 用 AI 写代码时，很多话直接说比打字快。我做 VoiceDuck，是为了开口时 Mac 的外放不会干扰语音输入。
+- 🎙️ **[VoiceDuck（语音降音）](https://github.com/patrlean/VoiceDuck/blob/main/README.zh-CN.md)** — 语音是 AI 的一种原生输入方式。电脑同时外放音频时，扬声器的声音可能干扰语音识别。VoiceDuck 在语音输入时自动降低外放音量，输入结束后再恢复。
 - 🧮 **[Open Math Model Agent](https://github.com/patrlean/open-math-model-agent/blob/main/README.zh-CN.md)** — 做一道建模题，要反复改假设、跑代码、写论文。我想把这些决定和证据留在同一个地方，写到最后还能查回每个结果是怎么来的。
 - 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site/blob/main/README.zh-CN.md)** — 同时开着好几个 AI 对话，每切回一个任务都得想自己做到哪儿了。我想把它们摊在同一个地方，一眼就能接上。
 - 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook/blob/main/README.zh-CN.md)** — 一忙起来，最容易忘的就是更新看板。我想关掉 Codex 对话后，下次回来依然能接着做，少写一份进度记录。
