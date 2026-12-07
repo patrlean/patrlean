@@ -21,7 +21,7 @@ I build AI agents, evaluation tools, and small tools for everyday development.
 
 ### Agents & Developer Tools
 
-- 🎙️ **[VoiceDuck](https://github.com/patrlean/VoiceDuck)** — Voice is a native way to interact with AI. Audio from the Mac's speakers can interfere with speech recognition, so VoiceDuck lowers speaker volume during dictation and restores it afterward.
+- 🎙️ **[VoiceDuck](https://github.com/patrlean/VoiceDuck)** — Voice is a native way to interact with AI. Dictation leaves your MacBook's speaker volume unchanged. VoiceDuck turns it down automatically when you start dictating.
 - 🧮 **[Open Math Model Agent](https://github.com/patrlean/open-math-model-agent)** — Modeling takes several rounds of changing assumptions, running code, and writing up results. I wanted those decisions and the evidence behind them to stay together through the final paper.
 - 🗂️ **[Idea Flows Site](https://github.com/patrlean/idea-flows-site)** — With five AI chats open, I spend too much time figuring out where I left off. I wanted to see the work laid out in one place so I could get back to it.
 - 🧭 **[Idea Flows Hook](https://github.com/patrlean/idea-flows-hook)** — A project board only helps if it's current. I wanted to leave a Codex chat and still have a record of where I left off, without writing another status update.
